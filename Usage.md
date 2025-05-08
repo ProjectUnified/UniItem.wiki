@@ -33,8 +33,8 @@ You can check [this site](https://central.sonatype.com/artifact/io.github.projec
 ```java
 AllItemProvider provider = new AllItemProvider();
 
-ItemStack item = provider.item("ia:your_item"); // Get item from id, can be null
-String id = provider.id(item); // Get id from item, can be null
+ItemStack item = provider.item(new ItemKey("ia", "my_item")); // Get item from key, can be null
+ItemKey key = provider.key(item); // Get key from item, can be null
 ```
 
 More methods can be found [here](https://projectunified.github.io/UniItem/io/github/projectunified/uniitem/all/AllItemProvider.html)
